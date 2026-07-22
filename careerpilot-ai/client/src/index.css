@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities; body{@apply bg-slate-50 text-slate-800;} input,select,textarea{@apply w-full rounded-lg border p-2;} button{@apply rounded-lg px-4 py-2 font-medium;} .card{@apply rounded-xl bg-white p-6 shadow-sm;} .btn{@apply bg-slate-900 text-white disabled:opacity-50;} .grid2{@apply grid gap-4 md:grid-cols-2;}
