@@ -1,0 +1,14 @@
+{
+  "name": "ai-college-advisor",
+  "version": "1.0.0",
+  "description": "AI-Powered College Admission Advisor App",
+  "main": "run.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "node run.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
